@@ -1,0 +1,112 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #e6b8af;
+    padding: 1rem 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #f0d2c2;
+}
+
+main {
+    padding: 2rem;
+}
+
+#inicio img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #e6b8af;
+    color: #fff;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #c69e8c;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.card {
+    width: 30%;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 0.5rem;
+}
+
+footer {
+    background-color: #e6b8af;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.social-media a {
+    margin: 0 0.5rem;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav ul {
+        text-align: left;
+    }
+    nav li {
+        display: block;
+        margin: 0.5rem 0;
+    }
+    .cards .card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards .card {
+        width: 90%;
+    }
+}
